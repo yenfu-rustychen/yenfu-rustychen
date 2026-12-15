@@ -3,3 +3,8 @@
 <a href="https://yenfu-rustychen.github.io/red-dust/mars-crash.html#game"><img src="cards/red-dust.png" width="49%" alt="RED DUST: a browser game. Stranded on Mars, twelve chapters, free in the browser."></a>
 <a href="https://yenfu-rustychen.github.io/robotic-arm/"><img src="cards/robotic-arm.png" width="49%" alt="Robotic Arm: a cardboard arm, moved over WiFi."></a>
 
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yenfu-rustychen/yenfu-rustychen/output/snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/yenfu-rustychen/yenfu-rustychen/output/snake.svg" width="100%" alt="Contribution graph, eaten by a snake">
+</picture>
